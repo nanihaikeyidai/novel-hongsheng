@@ -1,8 +1,8 @@
 {
   "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
   "revision": 0,
-  "last_node_id": 295,
-  "last_link_id": 507,
+  "last_node_id": 296,
+  "last_link_id": 508,
   "nodes": [
     {
       "id": 115,
@@ -1588,7 +1588,7 @@
           "name": "MODEL",
           "type": "MODEL",
           "links": [
-            507
+            508
           ]
         }
       ],
@@ -8585,6 +8585,84 @@
       },
       "color": "#233",
       "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 296,
+      "type": "LoraLoaderBypassModelOnly",
+      "pos": [
+        -1175.4569091796875,
+        5200.0
+      ],
+      "size": [
+        384.13946533203125,
+        82
+      ],
+      "flags": {
+        "disabled": false
+      },
+      "order": 77,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 508
+        },
+        {
+          "label": "lora_name",
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "label": "strength_model",
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            507
+          ]
+        }
+      ],
+      "title": "VBVR V2 一致性 (Licon)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.0",
+        "Node name for S&R": "LoraLoaderBypassModelOnly",
+        "ue_properties": {
+          "version": "7.8",
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "h3\\loras\\H3-Licon-VBVR-I2V-V2.safetensors",
+        1.0
+      ],
+      "widgets_values_named": {
+        "lora_name": "h3\\loras\\H3-Licon-VBVR-I2V-V2.safetensors",
+        "strength_model": 1.0
+      },
+      "color": "#233",
+      "bgcolor": "rgba(0,0,0,0)"
     }
   ],
   "links": [
@@ -9414,9 +9492,17 @@
     ],
     [
       507,
-      151,
+      296,
       0,
       295,
+      0,
+      "MODEL"
+    ],
+    [
+      508,
+      151,
+      0,
+      296,
       0,
       "MODEL"
     ]
