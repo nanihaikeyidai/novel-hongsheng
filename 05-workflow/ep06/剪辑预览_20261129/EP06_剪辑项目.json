@@ -1,0 +1,94 @@
+{
+  "output": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\剪辑预览_20261129\\红绳_EP06_归档剪辑_字幕预览.mp4",
+  "frame": {
+    "width": 960,
+    "height": 540,
+    "fps": 24
+  },
+  "clips": [
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_6-1a_跳车掀车_梅林_v4.mp4",
+      "in": 0,
+      "out": 12.8
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\6-2.mp4",
+      "in": 0,
+      "out": 8.7
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\6-2a.mp4",
+      "in": 0,
+      "out": 11.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\6-3.mp4",
+      "in": 0,
+      "out": 8.2
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S05_v6_本地_瞳孔红_镜头对陆沉.mp4",
+      "in": 0,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S06_v7_本地_刀实体_自信躲避_单人正面特写.mp4",
+      "in": 0,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S07_v5_本地_露脸_电拳弹刀.mp4",
+      "in": 0,
+      "out": 13.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S08_v3_凝刃十秒_技能文字.mp4",
+      "in": 0,
+      "out": 16.65
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S09_v4_本地_连续喊招_正面旋转.mp4",
+      "in": 0,
+      "out": 13.8
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S09-S10_v1_本地_六芒星瞬移电拳_速度5.mp4",
+      "in": 0,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S11_v1_本地_扣腕揭示帕斯卡_速度5.mp4",
+      "in": 0,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\片段12a_收束撤离_横屏成片.mp4",
+      "in": 0,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S12b_v3_本地_惊讶问话_中文.mp4",
+      "in": 1,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S12c.mp4",
+      "in": 0,
+      "out": 15.0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\视频归档\\EP06_S13_v2_本地_说话人对齐_无人背景.mp4",
+      "in": 0,
+      "out": 15.0
+    }
+  ],
+  "transition": {
+    "type": "none",
+    "duration": 0
+  },
+  "captions": {
+    "srt": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\剪辑预览_20261129\\EP06_字幕_预览.srt",
+    "position": "bottom",
+    "size": 26
+  }
+}
