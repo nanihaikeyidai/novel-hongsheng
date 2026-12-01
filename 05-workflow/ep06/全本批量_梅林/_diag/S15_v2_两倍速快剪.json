@@ -1,0 +1,11 @@
+{
+  "clips": [
+    {
+      "in": 1.75,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\视频草稿\\EP06_S15_v2_电拳冰刃_音效版.mp4",
+      "out": 15,
+      "speed": 2.0
+    }
+  ],
+  "output": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\视频草稿\\EP06_S15_v2_电拳冰刃_两倍速快剪.mp4"
+}
