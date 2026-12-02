@@ -1,0 +1,43 @@
+{
+  "output": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5_前10秒两倍速.mp4",
+  "frame": {
+    "fps": 24,
+    "height": 544,
+    "width": 960
+  },
+  "transition": {
+    "duration": 0,
+    "type": "none"
+  },
+  "clips": [
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5_对白对齐.mp4",
+      "out": 3,
+      "in": 0
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5_对白对齐.mp4",
+      "out": 6.791667,
+      "speed": 2,
+      "in": 3
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\视频草稿\\EP06_S15_v3_本地_帕斯卡回应_多角闪击冰锥.mp4",
+      "out": 8.875,
+      "speed": 2,
+      "in": 3.291667
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\视频草稿\\EP06_S15_v1_高速交锋_三LoRA_音效版.mp4",
+      "out": 4.708333,
+      "speed": 2,
+      "in": 2.916667
+    },
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5_对白对齐.mp4",
+      "out": 9.625,
+      "speed": 2,
+      "in": 6.791667
+    }
+  ]
+}

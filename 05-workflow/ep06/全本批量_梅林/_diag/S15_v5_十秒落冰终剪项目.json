@@ -1,0 +1,25 @@
+{
+  "frame": {
+    "fps": 24,
+    "width": 960,
+    "height": 544
+  },
+  "output": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\视频草稿\\EP06_S15_v5_两倍速快剪_十秒落冰电拳.mp4",
+  "transition": {
+    "type": "none",
+    "duration": 0
+  },
+  "clips": [
+    {
+      "in": 0,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5_前10秒两倍速.mp4",
+      "out": 10
+    },
+    {
+      "in": 0.416667,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5b_落冰尾段.mp4",
+      "speed": 2,
+      "out": 5.125
+    }
+  ]
+}
