@@ -1,0 +1,25 @@
+{
+  "output": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\视频草稿\\EP06_S15_v6_轻浮对白_正面攻防_1.3倍剪辑.mp4",
+  "frame": {
+    "fps": 24,
+    "height": 544,
+    "width": 960
+  },
+  "transition": {
+    "type": "none",
+    "duration": 0
+  },
+  "clips": [
+    {
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_前10秒_快慢剪辑.mp4",
+      "out": 10,
+      "in": 0
+    },
+    {
+      "speed": 1.3,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v5b_落冰尾段.mp4",
+      "out": 5.083333,
+      "in": 0.416667
+    }
+  ]
+}

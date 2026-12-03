@@ -185,3 +185,11 @@
 - 插件核查：无新增冲突；沿用 bsk probe failed / CODEX_BINARY_UNAVAILABLE / CURSOR_BINARY_UNAVAILABLE 三条非致命告警（有意不动，均不影响微信）。
 - 经验：本轮首次出现「DSH 进程整体死亡」型故障（此前都是限流/静默丢轮次）；`start_dsh_detached.cmd` + 手工回写 dsh_url.txt 流程一次成功，约 30s 起监听。
 
+## 2026-12-03 00:36（DSH / 微信链路夜检）—— 链路健康，修复 lumen-pet 插件不兼容
+- 五项探活全 OK，微信通信正常，无需服务层干预：代理（ProxyEnable=1 但 65532 有监听，非坏死）/ dsh web 303（PID 34252，今日 00:29 刚重启过，token 已回写 dsh_url.txt）/ DeepSeek 余额 **5.60 元**（11-25 为 42.13，一周消耗巨大，models+chat 200）/ 微信 getconfig 200 ret=0 typing_ticket=true（seen 168、out 200，较 11-25 的 83/90 大增）/ 应答闭环 OK（最后入站 12-02 08:03、出站 12-03 00:32，有真实收发）。
+- **新发现插件异常并修复**：err.log 出现 `dsh: warning: 1 entry did not activate` + `lumen-pet (dsh-lumen-pet): TypeError: tool "lumen_pet" must declare output {...}`。根因 = DSH 内核升级后 dsh-tools 要求工具注册必须有 `output:{schema,render}` 且执行入口为 `execute()`，而该桌宠插件仍是旧接口（只有 `run()`、无 output 声明）。此插件与微信链路无关。
+- 修复方式（低风险、不动当前健康进程）：备份 `dsh-lumen-pet/src/plugin.js.bak-20261203`，补 `output:{schema,render}`（render 兼容旧 `{content:[]}` 返回）、`run`→`execute`；`node --check` 语法通过。**未重启 DSH**（避免历史多次重启踩坑），补丁下次自然重启即生效。
+- 沿用非致命告警有意不动：bsk probe failed / CODEX / CURSOR / dsh-remote `ACCOUNT_AUTH_REQUIRED`（远程控制授权，需用户 /remote login，不影响微信）/ 大量 TAG_RESOLVE_FAILED（普通 yaml 解析器噪声）。
+- 需用户动作：DeepSeek 余额仅 5.60 元，走 deepseek-* 模型的会话与 Codex CLI 即将 402，建议尽快充值（默认微信 agent 模型 workbuddy:hy4free 不受影响）。
+- 本次会话用户另附请求：将一条 MJ 生图提示词转为 MOSS 中文提示词，已交付 `05-workflow/output/MOSS提示词_斑马线漫步.txt`。
+

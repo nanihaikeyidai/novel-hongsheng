@@ -1,0 +1,49 @@
+{
+  "output": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_前10秒_快慢剪辑.mp4",
+  "frame": {
+    "height": 544,
+    "fps": 24,
+    "width": 960
+  },
+  "transition": {
+    "duration": 0,
+    "type": "none"
+  },
+  "clips": [
+    {
+      "in": 0,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_对白与正面攻防.mp4",
+      "out": 2.916667
+    },
+    {
+      "speed": 1.3,
+      "in": 2.916667,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_对白与正面攻防.mp4",
+      "out": 3.666667
+    },
+    {
+      "speed": 1.3,
+      "in": 4.208333,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_对白与正面攻防.mp4",
+      "out": 4.5
+    },
+    {
+      "speed": 1.3,
+      "in": 5.0,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_对白与正面攻防.mp4",
+      "out": 8.75
+    },
+    {
+      "speed": 1.1,
+      "in": 8.75,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_对白与正面攻防.mp4",
+      "out": 10.625
+    },
+    {
+      "speed": 1.3,
+      "in": 10.625,
+      "src": "D:\\HermesWorkspace\\ai小说\\红绳\\05-workflow\\ep06\\全本批量_梅林\\_diag\\EP06_S15_v6_对白与正面攻防.mp4",
+      "out": 12.958333
+    }
+  ]
+}
