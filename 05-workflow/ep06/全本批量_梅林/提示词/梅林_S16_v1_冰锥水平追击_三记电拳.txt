@@ -1,0 +1,24 @@
+subject_definitions:
+<Subject 1> Pascal, <Picture 1>: blond hair, white shirt, black vest, silver feather pin, a faint playful smirk, empty hands, standing on the left of frame.
+<Subject 2> ND underground garage, <Picture 2>: cold white ceiling tubes, yellow-black striped pillars, wet reflective floor. A large cluster of inverted transparent icicles hangs from the low ceiling, wide roots attached to the slab, sharp tips pointing straight down. Floor stays flat with only a thin sheen of water.
+<Subject 3> Lan Sun, <Picture 3>: electric-blue hair with shaved streaks, black sunglasses, black high-collar long coat, dark blue inner layer, gloves and black boots. Short bright blue arcs crawl over his knuckles.
+
+summary:
+[reference generation] Picking up from Pascal glancing up at the ceiling: the hanging icicles snap loose and plummet, turn ninety degrees above the wet floor, and streak horizontally at Lan Sun. Lan Sun teleports once, then deflects three separate icicles in three different ways with electric punches, each strike scattering solid ice. The last shard grazes past his arm and cuts a thin notch into the pillar behind him.
+
+retention_analysis:
+Pascal holds frame left, Lan Sun frame right, same lane, camera stays on one side of the duel axis. Only one Lan Sun: he vanishes at his spot and reappears at the adjacent parking line, never two at once. One single cluster of icicles throughout — same count, same transparent ice, from the ceiling only. Icicle motion has exactly three phases: tips-down vertical drop, a ninety-degree turn one meter above the floor, then level flight just above the wet surface. Icicles are solid; each punch impact breaks one into hard shards, never smoke or light. Three defenses must differ in line and force: palm-face smash, palm-edge sweep, body sidestep. The pillar behind Lan Sun stays intact until the final graze, then shows one thin wet cut. Both men keep the same costume and face as the references. No speech, no on-screen text.
+
+detailed_description:
+16:9 widescreen, 2K cinematic, high-detail cel-shaded anime, cold blue-grey garage, sharp wet-floor reflections, hard cuts.
+[Shot 1] 0-2.5s, low-angle two-shot medium-wide, ceiling tubes and hanging ice clearly visible. Pascal, left, lifts his chin toward the ceiling, faint smirk; the icicle roots snap off the slab and dozens of tips drop straight down. Lan Sun, right, looks up. No running, no wind-up — the drop starts on frame one.
+[Shot 2] 2.5-4s, electric-burst match cut, same-lane wide. Lan Sun flashes out of his spot and reappears at the next parking line to the right, no running, only one of him. The falling icicle cluster is still visible on the left in the same frame.
+[Shot 3] 4-6.5s, lateral tracking on the same cluster. One meter above the floor the icicles snap to ninety degrees, tips aimed at Lan Sun, and fly level left-to-right just over the wet surface; ice glints and floor reflections sweep together.
+[Shot 4] 6.5-11s, Lan Sun three-quarter medium, continuous hard cuts, three DIFFERENT blocks. First: his palm face drives straight into the lead icicle on the center line — it bursts forward into shards, blue arc flashes, his heel slides back half a step. Second: his palm edge sweeps diagonally across the next icicle — it spins off sideways and shatters on the floor, his waist pivots. Third: he sidesteps a chained pair — they graze past his arm, one cuts a thin wet notch into the pillar behind him, no explosion, no collapse. Each impact sends shards in a different direction.
+[Shot 5] 11-15s, cut inherits the same stance, two-shot medium. Lan Sun lowers his fist, arcs still jumping on his knuckles, the smirk gone, eyes fixed on Pascal; he re-clenches and the arcs burn longer. Pascal, left, keeps the faint playful smirk, hands open, unhurried. Wet pillar notch stays visible behind Lan Sun. Both silent to the end.
+Avoid: icicles rising from the floor, ground water jets, duplicate Lan Sun, smoke, light beams, subtitles, captions, on-screen text, watermark, third person, repeating the same block, speech, lip movement.
+
+overall_soundscape:
+Icicle roots cracking, vertical falling wind, short electric bursts, ice friction on the ninety-degree turn, horizontal tearing wind, three distinct punch impacts and crystal shatters, a thin wet cut into concrete. No human voice, no dialogue.
+
+non_diegetic_music: N/A
