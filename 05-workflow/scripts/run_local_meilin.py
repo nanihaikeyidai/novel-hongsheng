@@ -314,7 +314,7 @@ def main():
         return 2
     print(f'已提交 prompt_id={pid}')
 
-    while time.time() - t0 < 3600:
+    while time.time() - t0 < 7200:
         time.sleep(20)
         el = (time.time() - t0) / 60
         try:
