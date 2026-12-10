@@ -1,0 +1,22 @@
+{
+  "materials": [
+    {
+      "id": "mat_4apn9m54",
+      "file": "materials/mat_4apn9m54.wav",
+      "durationSec": 219.0535,
+      "sampleRate": 48000,
+      "channels": 2,
+      "kind": "music",
+      "bytes": 42058498,
+      "peakDb": 0,
+      "rmsDb": -16.892,
+      "source": {
+        "kind": "imported",
+        "originalName": "温馨 (2).mp3",
+        "originalFormat": "mp3",
+        "importedAt": "2026-12-10T13:22:48Z",
+        "original": "sources/mat_4apn9m54.orig.mp3"
+      }
+    }
+  ]
+}

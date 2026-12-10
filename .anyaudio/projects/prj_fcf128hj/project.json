@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "prj_fcf128hj",
+  "name": "蒂法电影光影配乐",
+  "sampleRate": 48000,
+  "durationSec": 30,
+  "normalizeGainDb": 1.32,
+  "masterFaderDb": 0,
+  "createdAt": "2026-12-10T13:22:40Z",
+  "modifiedAt": "2026-12-10T13:26:16Z",
+  "history": [
+    {
+      "at": "2026-12-10T13:22:40Z",
+      "by": "agent",
+      "note": "创建工程"
+    },
+    {
+      "at": "2026-12-10T13:22:48Z",
+      "by": "agent",
+      "note": "导入素材「温馨（前 30 秒）」到轨道「温馨配乐」"
+    },
+    {
+      "at": "2026-12-10T13:26:10Z",
+      "by": "agent",
+      "note": "imported video 蒂法_光影运镜_RelayVSR2倍_静音.mp4"
+    }
+  ],
+  "video": {
+    "path": "video/mat_j5nnz2zn.mp4",
+    "durationSec": 30,
+    "locked": true
+  },
+  "tracks": [
+    {
+      "id": "trk_mtn1tw",
+      "name": "温馨配乐",
+      "category": "music",
+      "muted": false,
+      "solo": false,
+      "items": [
+        {
+          "id": "itm_aomcas",
+          "material": "mat_4apn9m54",
+          "startSec": 0,
+          "inSec": 0,
+          "outSec": 30,
+          "gainDb": 0,
+          "pan": 0,
+          "fadeInSec": 1,
+          "fadeOutSec": 2,
+          "muted": false,
+          "label": "温馨（前 30 秒）"
+        }
+      ]
+    }
+  ]
+}
